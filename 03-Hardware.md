@@ -3,27 +3,27 @@ This section covers the Hardware description of the device. It includes the *Bil
 ## 3.1. Bill of Materials (BOM)
 The *MiDispositivoMIDI V3* (MDM V3) is built up by several elements both mechanic and electronic. The following BOM shows all the elements, their quantity (Q.), their identifier (ID), their description (DESCRIPTION) and the Part Number (PN).
 
-01 Silicone Pad 4x4 10x10cm
-01 Wood CNC Laser Cut MiDispositivoMIDI V3 Cover
-01 PCB MDM_V3_ControlBoard
-01 PCB MDM_V3_LedPad
-01 Arduino Leonardo Micro Pro
-16 WS2812B RGB Addressable LED
-18 Ceramic Capacitor SMD 1206 10uF
-19 Resistor SMD 1206 10kOhm
-01 Resistor SMD 1206 47Ohm
-02 Angled Tactile Switch
-01 Tactile Switch
-01 IC 74HC4067 16to1 Multiplexer
-01 DIP Switch 1x4 SMD
-01 Male 2x4 Pin Row
-01 Male 1x3 Pin Row
-01 Female 2x4 Pin Row
-01 Female 1x3 Pin Row
-04 M2x20 Screw
-04 M2 Black Plastic Screw Separator
-04 M2 Washer
-04 M2 Nut
+* 01 Silicone Pad 4x4 10x10cm
+* 01 Wood CNC Laser Cut MiDispositivoMIDI V3 Cover
+* 01 PCB MDM_V3_ControlBoard
+* 01 PCB MDM_V3_LedPad
+* 01 Arduino Leonardo Micro Pro
+* 16 WS2812B RGB Addressable LED
+* 18 Ceramic Capacitor SMD 1206 10uF
+* 19 Resistor SMD 1206 10kOhm
+* 01 Resistor SMD 1206 47Ohm
+* 02 Angled Tactile Switch
+* 01 Tactile Switch
+* 01 IC 74HC4067 16to1 Multiplexer
+* 01 DIP Switch 1x4 SMD
+* 01 Male 2x4 Pin Row
+* 01 Male 1x3 Pin Row
+* 01 Female 2x4 Pin Row
+* 01 Female 1x3 Pin Row
+* 04 M2x20 Screw
+* 04 M2 Black Plastic Screw Separator
+* 04 M2 Washer
+* 04 M2 Nut
 
 [[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/MDM_V3_HW_Components.png]]
 
