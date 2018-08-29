@@ -1,4 +1,3 @@
-### 05 Example
 ![back](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/back.jpg)
 In the [sw](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/tree/master/03_sw) section you will find some examples. They will allow you to discover the functionalities of the device and explore its capabilities.
 
