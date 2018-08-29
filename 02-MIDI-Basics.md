@@ -1,5 +1,3 @@
-### 02 MIDI Basics
-
 ![green](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/green.jpg)
 
 The MIDI (_Musical Instruments Digital Interface_) is a very well known protocol in the music industry, used to connect digital instruments between them and with a computer. It allows to send and receive messages trough for example a USB cable.
