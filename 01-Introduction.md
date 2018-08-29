@@ -1,5 +1,3 @@
-# 01 Introduction
-
 [[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/touchpads.JPG]]
 
 ## 1.1. ¿What is MiDispositivoMIDI?
