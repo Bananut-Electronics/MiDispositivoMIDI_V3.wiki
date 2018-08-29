@@ -1,4 +1,3 @@
-### 06 Ableton Live
 ![img](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/yellow.jpg)
 
 For this section we will assume that you have just bought the controller, which comes with the code [Simple](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/tree/master/03_sw/02_controller/MiDispositivoMIDI_V3_Rev_A3C_Simple_V1) inside or that you have loaded a code that sends MIDI.
