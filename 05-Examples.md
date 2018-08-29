@@ -6,7 +6,7 @@ Understand how to address and program the RGB LEDs. For changing the value just 
 
 ```
 ledPad[0][0] = 0;    //0 corresponds to the intensity of red color
-ledPad[0][1] = 255;   //1 corresponds to the intensity of green color
+ledPad[0][1] = 255;  //1 corresponds to the intensity of green color
 ledPad[0][2] = 0;    //2 corresponds to the intensity of blue color
 ```
 
