@@ -1,4 +1,3 @@
-### 07 Coding
 ![code](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/back.jpg)
 
 ## Simple Code
