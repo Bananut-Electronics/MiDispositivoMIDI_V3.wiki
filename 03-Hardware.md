@@ -1,4 +1,3 @@
-# 3. Hardware
 This section covers the Hardware description of the device. It includes the *Bill of Materials* (BOM), an explanation of certain elements and a complete assembly guide.
 
 ## 3.1. Bill of Materials (BOM)
