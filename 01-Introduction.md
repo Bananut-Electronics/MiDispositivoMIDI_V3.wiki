@@ -1,4 +1,4 @@
-[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/touchpads.JPG]]
+[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/images/touchpads.JPG]]
 
 ## 1.1. ¿What is MiDispositivoMIDI?
 *MiDispositivoMIDI V3* is a *Do It Yourself (DIY)* *Open Source (OS)* MIDI Controller based in *Arduino*. It can be easily used to control any MIDI audio program such as *Ableton* or *Logic* and it has the following features:
@@ -27,7 +27,7 @@ It was a rough, basic version based in *Arduino UNO*. Although it had a variety 
 
 The aim of the first designs were to organize workshops for the other students of the university. These workshop were a nice success and many students had their very first encounter with *Arduino*, soldering and electronics.
 
-[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/MDM_V3_INTRO_Workshop_0.png]]
-[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/MDM_V3_INTROWorkshop_1.png]]
+[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/images/MDM_V3_INTRO_Workshop_0.jpg]]
+[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/images/MDM_V3_INTROWorkshop_1.jpg]]
 
 Lately, the idea of a new version was brought up. Our aim with this new version is not only to improve but to give the *MiDispositivoMIDI* a whole new concept, making it modular, flat and better built and functional.
