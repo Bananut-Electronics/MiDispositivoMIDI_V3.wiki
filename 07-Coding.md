@@ -1,5 +1,8 @@
 ![code](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/images/back.jpg)
 
+## Arduino C++ Library
+Since February 2019, you can download our library from the official Arduino repository through the Arduino IDE. In there you can find more easy to use examples and some new functionalities. The code is self-documented, so feel free to play with it.
+
 ## Simple Code
 Open the code [Simple](https://github.com/Bananut-Electronics/MiDispositivoMIDI_V3/tree/master/examples/MDM_V3_NoLibrary_DefaultCode) from the software folder. This code sends noteOn messages if you press a button and noteOff messages when you release the button. The following code section can be changed:
 ```
