@@ -1,6 +1,6 @@
-![img](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/yellow.jpg)
+![img](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/images/yellow.jpg)
 
-For this section we will assume that you have just bought the controller, which comes with the code [Simple](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/tree/master/03_sw/02_controller/MiDispositivoMIDI_V3_Rev_A3C_Simple_V1) inside or that you have loaded a code that sends MIDI.
+For this section we will assume that you have just bought the controller, which comes with the code [Simple](https://github.com/Bananut-Electronics/MiDispositivoMIDI_V3/tree/master/examples/MDM_V3_NoLibrary_DefaultCode) inside or that you have loaded a code that sends MIDI.
 
 Our MIDI controller does not need any other software to work, it sends real MIDI like a normal commercial device. There is no need of installing Hairless or MIDIYoke like in other devices. Configuring Ableton is quite easy.
 
