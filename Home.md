@@ -1,5 +1,5 @@
 
-[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/MDM_V3_INTRO_Device0.JPG]]
+[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/images/MDM_V3_INTRO_Device0.JPG]]
 
 Hi! Welcome to the MiDispositivoMIDI V3 Wiki!
 
@@ -14,7 +14,7 @@ Please check the content for any info you may need as a user/developper and cont
 * [05 Examples](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/wiki/05-Examples)
 * [06 Ableton Live](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/wiki/06-Ableton-Live])
 
-[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/MDM_V3_INTRO_Device1.JPG]]
+[[https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/images/MDM_V3_INTRO_Device1.JPG]]
 
 
 
