@@ -1,5 +1,5 @@
 ![back](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/images/back.jpg)
-In the [sw](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/tree/master/03_sw) section you will find some examples. They will allow you to discover the functionalities of the device and explore its capabilities.
+In the [sw](https://github.com/Bananut-Electronics/MiDispositivoMIDI_V3/tree/master/examples) section you will find some examples. They will allow you to discover the functionalities of the device and explore its capabilities.
 
 ## Exercise 1
 Understand how to address and program the RGB LEDs. For changing the value just modify the array `ledPad`, where the first index is the LEd (from 0 to 15) and the second if the color (0 for red, 1 for green, 2 for blue). This example will light up the first LED (index 0) with a green color. Note that each color intensity goes from 0 to 255.
