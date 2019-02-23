@@ -1,7 +1,7 @@
-![code](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/04_img/back.jpg)
+![code](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/blob/master/images/back.jpg)
 
 ## Simple Code
-Open the code [Simple](https://github.com/Bananut-Electronics/MiDispositivoMIDI_VA3C/tree/master/03_sw/02_controller/MiDispositivoMIDI_V3_Rev_A3C_Simple_V1) from the software folder. This code sends noteOn messages if you press a button and noteOff messages when you release the button. The following code section can be changed:
+Open the code [Simple](https://github.com/Bananut-Electronics/MiDispositivoMIDI_V3/tree/master/examples/MDM_V3_NoLibrary_DefaultCode) from the software folder. This code sends noteOn messages if you press a button and noteOff messages when you release the button. The following code section can be changed:
 ```
 // This following section can be change by the user                     //
 // ---------------------------------------------------------------------//
